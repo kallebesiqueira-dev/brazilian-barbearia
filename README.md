@@ -250,6 +250,24 @@ Nenhuma URL foi inventada; não há formulário simulando reservas.
 - Edite dados do negócio apenas em `js/config.js` e `js/products.js` — nunca direto no HTML.
 - Antes de commitar: abra o site localmente e confira console limpo + vitrine renderizada.
 
+## 🧩 Arquitetura e UML
+
+> Diagramas em [Mermaid](https://mermaid.js.org), gerados a partir do código (schema e dependências) e renderizados direto pelo GitHub.
+
+### Arquitetura
+
+```mermaid
+flowchart LR
+    C([Cliente]) --> H[index.html]
+    H --> CFG[js/config.js<br/>dados do negócio]
+    H --> PRD[js/products.js<br/>vitrine]
+    H --> GS[GSAP<br/>animações]
+    H --> SEO[Schema.org · sitemap<br/>SEO local]
+    H -->|agendar / dúvidas| WA[WhatsApp]
+    H -->|deploy| V[Vercel]
+```
+
+
 ## 20. Licença
 
 O código está sob a **licença MIT** — © 2026 [Kallebe Gallo](https://github.com/kallebesiqueira-dev) (ver [`LICENSE`](LICENSE)). As fotografias, os vídeos e a marca/arte "Brazilian Barbearia" pertencem à barbearia e **não** são cobertos pela licença do código.
