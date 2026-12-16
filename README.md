@@ -250,6 +250,12 @@ Nenhuma URL foi inventada; não há formulário simulando reservas.
 - Edite dados do negócio apenas em `js/config.js` e `js/products.js` — nunca direto no HTML.
 - Antes de commitar: abra o site localmente e confira console limpo + vitrine renderizada.
 
+## 🌐 Site no ar
+
+<p align="center"><img src="docs/live-preview.jpg" alt="Captura atual de https://brazilian-barbearia.vercel.app" width="900"></p>
+
+<p align="center"><sub>Captura atual de https://brazilian-barbearia.vercel.app (12/2026)</sub></p>
+
 ## 🧩 Arquitetura e UML
 
 > Diagramas em [Mermaid](https://mermaid.js.org), gerados a partir do código (schema e dependências) e renderizados direto pelo GitHub.
