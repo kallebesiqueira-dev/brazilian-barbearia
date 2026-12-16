@@ -1,5 +1,16 @@
 # Brazilian Barbearia — Site Oficial
 
+<p align="center">
+  <a href="https://brazilian-barbearia.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-7C3AED?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/license-MIT-A855F7?style=for-the-badge" alt="license">
+</p>
+
+> 🇬🇧 **TL;DR:** Premium, fully responsive landing page for a real barbershop in Paulo Afonso (Bahia, Brazil): price menu, gallery, product showcase, map and local SEO. Vanilla HTML/CSS/JS, no framework, deployed on Vercel.
+
+
 Landing page premium da **Brazilian Barbearia** — Rua Manoel Novais, 600, Paulo Afonso, Bahia, Brasil. À frente do atendimento está **Carlos**, barbeiro com mais de 5 anos de experiência.
 
 ![Hero no desktop](docs/screenshots/hero-desktop.jpg)
@@ -242,3 +253,15 @@ Nenhuma URL foi inventada; não há formulário simulando reservas.
 ## 20. Licença
 
 O código está sob a **licença MIT** — © 2026 [Kallebe Gallo](https://github.com/kallebesiqueira-dev) (ver [`LICENSE`](LICENSE)). As fotografias, os vídeos e a marca/arte "Brazilian Barbearia" pertencem à barbearia e **não** são cobertos pela licença do código.
+
+---
+
+<div align="center">
+
+**Built by [Kallebe Gallo](https://github.com/kallebesiqueira-dev)** · Full-Stack AI Engineer · co-founder of [CTRL Agency](https://ctrlagency.dev)
+
+If you find this project useful, please ⭐ **star the repo** and [**follow me on GitHub**](https://github.com/kallebesiqueira-dev) for more.
+
+[Portfolio](https://kallebegallo.ctrlagency.dev) · [LinkedIn](https://www.linkedin.com/in/kallebe-gallo-a55b01211) · [Email](mailto:kallebesiqueira@gmail.com)
+
+</div>
